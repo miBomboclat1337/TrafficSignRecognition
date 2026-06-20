@@ -1,0 +1,22 @@
+# Виртуальное окружение
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Данные проекта
+dataset/
+models/
+results/
+history/
+
+# Jupyter
+.ipynb_checkpoints/
