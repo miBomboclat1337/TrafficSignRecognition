@@ -19,9 +19,7 @@ for folder in [
 ]:
     folder.mkdir(parents=True, exist_ok=True)
 
-# ==========================
-# Выбор устройства
-# ==========================
+
 
 if torch.backends.mps.is_available():
     DEVICE = torch.device("mps")
