@@ -72,6 +72,24 @@ torch.save(
     MODELS_DIR / "resnet18.pth"
 )
 
+from evaluation.evaluate import evaluate_model
+from evaluation.save_results import save_metrics
+
+metrics = evaluate_model(
+    model,
+    test_loader
+)
+
+print("\nМетрики:")
+
+for key, value in metrics.items():
+    print(f"{key}: {value:.4f}")
+
+save_metrics(
+    "ResNet18",
+    metrics
+)
+
 print(
     "\nМодель сохранена."
 )
